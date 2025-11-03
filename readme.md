@@ -72,14 +72,14 @@ The analysis revealed clear sales patterns across fat content, outlet size, and 
 | Understanding data context            | Conducted feature-by-feature exploration to interpret column meanings.             |
 | Handling missing “Item Weight” values | Imputed using statistical measures (mean/median) based on item types.              |
 | Duplicate “Item Identifier” entries   | Investigated and retained legitimate duplicates representing different outlets.    |
-| Defining KPIs                         | Collaborated on business-oriented KPIs focused on sales trends and performance.    |
+| Defining KPIs                         | Defined business-oriented KPIs focused on sales trends and performance.            |
 | Creating graphs & charts              | Used visualization libraries to make results interpretable and presentation-ready. |
 
 ---
 
 ## 🌟 Suggestions & Next Steps
 
-* **Enhance Data Depth:** Incorporate time-based features (e.g., monthly or seasonal sales) to identify sales trends.
+* **Enhance Data Depth:** Incorporate time-based features (e.g., yearly or seasonal sales) to identify sales trends.
 * **Customer Segmentation:** Analyze customer demographics and purchase frequency for targeted marketing.
 * **Predictive Modeling:** Implement sales forecasting using machine learning techniques.
 * **Dashboard Integration:** Create an interactive dashboard (using Power BI or Streamlit) for real-time business insights.
